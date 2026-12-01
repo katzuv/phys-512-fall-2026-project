@@ -1,5 +1,3 @@
-"""Generate report figures for Northern Bald Ibis flocking."""
-
 import sys
 from pathlib import Path
 
